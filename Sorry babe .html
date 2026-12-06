@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Babee ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#ffafbd,#ffc3a0,#ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+  color: #a51c50;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  background: rgba(255,255,255,.95);
+  padding: 32px 22px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 15px 45px rgba(150,20,70,.25);
+  animation: appear 1s ease;
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(30px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  50% {transform:scale(1.2);}
+}
+
+h1 {
+  color:#e91e63;
+  font-size:30px;
+  margin-bottom:12px;
+}
+
+p {
+  line-height:1.7;
+  font-size:16px;
+}
+
+.love {
+  background:#fff0f5;
+  padding:17px;
+  border-radius:18px;
+  margin:20px 0;
+  line-height:1.8;
+}
+
+.buttons {
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-top:22px;
+}
+
+button {
+  border:none;
+  padding:15px;
+  border-radius:30px;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:active {
+  transform:scale(.95);
+}
+
+.yes {
+  background:linear-gradient(90deg,#ff4081,#e91e63);
+  color:white;
+}
+
+.later {
+  background:#ffe0eb;
+  color:#c2185b;
+}
+
+.extra {
+  background:#fce4ec;
+  color:#ad1457;
+}
+
+#answer {
+  display:none;
+  background:#fff0f5;
+  border-radius:18px;
+  padding:18px;
+  margin-top:20px;
+  animation:appear .6s ease;
+}
+
+#floating {
+  position:fixed;
+  top:-30px;
+  font-size:23px;
+  animation:fall linear infinite;
+  pointer-events:none;
+}
+
+@keyframes fall {
+  to {transform:translateY(110vh) rotate(360deg);}
+}
+
+.footer {
+  font-size:13px;
+  color:#c2185b;
+  margin-top:22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="heart">❤️</div>
+
+  <h1>I'm Sorry Babee 🥺</h1>
+
+  <p>To my favourite person, my Sanuu 💗</p>
+
+  <div class="love">
+    I know I may have hurt you,
+    Malai thaxa babee mailey tmly hurt garyaa. 
+    Sorry mailwy testo vannw khojeko hoinw 🥹❣️ 
+    I am really sorry sanuu 🥹 
+    Please maff gardauu nww 😭🥹 
+    and I'm truly sorry.
+
+    <br><br>
+
+    I never want you to feel unimportant.
+    Your feelings matter to me,
+    and I want to understand you better.
+    Sorry🥹😭 babee mailwy testo vannw khojeko hoinw mailwy. Ma Jiskayarw vaneko ho kassam 🥹 😭. Babee maff gardauu nw aaba btw vandinww ma testo ke née 😭🥹❤️ sorry babee 🙏 😭 
+ 
+    <br><br>
+
+    I'm not perfect, but I genuinely
+    want to become better for us. ❤️
+    I truly loves you babee 💕 
+  </div>
+
+  <h3>Can you forgive me, my love? 🥹</h3>
+
+  <div class="buttons">
+
+    <button class="yes" onclick="forgive()">
+      Yes, I forgive you ❤️
+    </button>
+
+    <button class="later" onclick="notYet(this)">
+      No, I don't forgive you 🥺
+    </button>
+
+    <button class="extra" onclick="loveMessage()">
+      Send me a hug 🤗
+    </button>
+
+  </div>
+
+  <div id="answer"></div>
+
+  <div class="footer">
+    Made with love, only for you 💕
+    <br>
+    Forever your babee ❤️
+  </div>
+
+</div>
+
+<script>
+
+function forgive() {
+  const answer = document.getElementById("answer");
+
+  answer.style.display = "block";
+
+  answer.innerHTML = `
+    <h2>YAYYYY! 🥹❤️</h2>
+    <p>
+    Thank you, my Sanuu!
+    Your feelings will always matter to me.
+    Thaku soomuch babee 💕 loves you more than mee. Untill my last breath 💕❣️ from my inner sole of the heart 💕❤️ 
+    Let's make more beautiful memories together.
+    I love youuu! 💋💕 At last I am really sorry babee🥹❤️🙏 
+    </p>
+  `;
+}
+
+function notYet(btn) {
+  const answer = document.getElementById("answer");
+
+  answer.style.display = "block";
+
+  answer.innerHTML = `
+    <h2>⚠️ Oops! Error 404</h2>
+    <h3>This option doesn't exist! 😂❤️</h3>
+    <p>
+      Sorry Babee, this option is currently unavailable.
+      Please try again with the ❤️ button!
+    </p>
+    <p>Made with love for my Sanuu 💗</p>
+  `;
+
+  btn.innerHTML = "Option unavailable 😂";
+}
+
+function loveMessage() {
+  const answer = document.getElementById("answer");
+
+  answer.style.display = "block";
+
+  answer.innerHTML = `
+    <h2>Big Huggg! 🤗❤️</h2>
+    <p>
+    Sending you the biggest virtual hug!
+    I wish I could make you smile right now.
+    You mean so much to me, Babee! 💗
+    </p>
+  `;
+}
+
+// Floating hearts animation
+
+const hearts = ["❤️","💕","💗","💖","🌸"];
+
+for(let i=0; i<18; i++) {
+
+  let heart = document.createElement("div");
+
+  heart.id = "floating";
+  heart.innerHTML = hearts[i % hearts.length];
+
+  heart.style.left = Math.random()*100 + "vw";
+
+  heart.style.animationDuration =
+    (4 + Math.random()*6) + "s";
+
+  heart.style.animationDelay =
+    Math.random()*5 + "s";
+
+  document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
